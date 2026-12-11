@@ -105,6 +105,9 @@ To release a version:
 2. Write the changes below, in `README.md` and in the changelogs.
 3. Commit, `git tag v1.4.0` and `git push --tags`.
 
+### 1.3.2 — 2026-12-11
+- Equipment: new **Guten / Microbrewery BM-S400M-1 · 40 L** profile (all-in-one with malt pipe).
+
 ### 1.3.1 — 2026-11-13
 - About: donations via **Mercado Pago**; bank transfer details removed.
 

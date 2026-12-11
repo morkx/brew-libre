@@ -103,6 +103,9 @@ Para publicar una versión:
 2. Anotá los cambios abajo, en `README.en.md` y en los changelogs.
 3. Commit, `git tag v1.4.0` y `git push --tags`.
 
+### 1.3.2 — 2026-12-11
+- Equipos: nuevo perfil **Guten / Microbrewery BM-S400M-1 · 40 L** (todo en uno con tubo de malta).
+
 ### 1.3.1 — 2026-11-13
 - «Acerca de»: donaciones con **Mercado Pago**; se quitaron los datos de transferencia bancaria.
 
